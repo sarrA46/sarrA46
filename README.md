@@ -1,4 +1,4 @@
-<img width="596" height="148" alt="image" src="https://github.com/user-attachments/assets/b254263b-caa4-42a5-a733-dd13358debaf" />
+<img width="1280" height="640" alt="github_social_preview_1280x640" src="https://github.com/user-attachments/assets/ddff7a21-c981-4248-bbb8-d8e32bcfde69" />
 
 **Bonjour, je suis Sarra Arous 👋**
 
