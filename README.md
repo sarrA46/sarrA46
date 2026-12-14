@@ -1,5 +1,6 @@
-<p align="center"> <img src="assest/banner_future_computer_engineer.png" alt="Sarra Arous, élève ingénieure en Génie Informatique" width="100%"> </p>
-# Bonjour, je suis Sarra Arous 👋
+<img width="445" height="111" alt="Capture d&#39;écran 2026-11-22 134344" src="https://github.com/user-attachments/assets/3c031b6e-51ec-4701-9f28-cfcacbd9a9f9" />
+
+**Bonjour, je suis Sarra Arous 👋**
 
 **Élève ingénieure en Génie Informatique** à l'Institut International de Technologie (Sfax, Tunisie).
 Je conçois des **systèmes intelligents** à la frontière de l'**intelligence artificielle**, de la **vision par ordinateur** et de l'**IoT / systèmes embarqués**.
