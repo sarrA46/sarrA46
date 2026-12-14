@@ -1,4 +1,4 @@
-<img width="445" height="111" alt="Capture d&#39;écran 2026-11-22 134344" src="https://github.com/user-attachments/assets/3c031b6e-51ec-4701-9f28-cfcacbd9a9f9" />
+<img width="596" height="148" alt="image" src="https://github.com/user-attachments/assets/b254263b-caa4-42a5-a733-dd13358debaf" />
 
 **Bonjour, je suis Sarra Arous 👋**
 
